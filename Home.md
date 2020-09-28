@@ -13,3 +13,5 @@ Para ver mas tutoriales como este visita la sección PiptoDo en https://piptonit
 [4. Mostrar eventos en el calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/4.-Mostrar-eventos-en-el-calendario)
 
 [5. Añadir eventos al calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/5.-A%C3%B1adir-eventos-al-calendario.)
+
+[6. Ver y editar eventos en el calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/6.-Ver-y-editar-eventos-en-el-calendario)
