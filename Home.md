@@ -19,3 +19,5 @@ Para ver mas tutoriales como este visita la sección PiptoDo en https://piptonit
 [7. Eliminar eventos del calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/7.-Eliminar-eventos-del-calendario)
 
 [8. Crear botones personalizados](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/8.-Crear-botones-personalizados)
+
+[9. Dividir el código del calendario del resto](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/9.-Dividir-el-c%C3%B3digo-del-calendario-del-resto)
