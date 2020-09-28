@@ -17,3 +17,5 @@ Para ver mas tutoriales como este visita la sección PiptoDo en https://piptonit
 [6. Ver y editar eventos en el calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/6.-Ver-y-editar-eventos-en-el-calendario)
 
 [7. Eliminar eventos del calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/7.-Eliminar-eventos-del-calendario)
+
+[8. Crear botones personalizados](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/8.-Crear-botones-personalizados)
