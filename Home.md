@@ -2,7 +2,7 @@ Bienvenido a la Wiki de este tutorial.
 
 Para ver mas tutoriales como este visita la sección PiptoDo en https://piptonita.com
 
-## Índice
+## Preparar el calendario
 
 [1. Cargar librerías y mostrar calendario](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/1.-Cargar-librer%C3%ADas-y-mostrar-calendario)
 
