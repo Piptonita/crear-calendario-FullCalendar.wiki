@@ -29,3 +29,5 @@ Para ver mas tutoriales como este visita la sección PiptoDo en https://piptonit
 [2. Agregar eventos a la base de datos](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/10.2.-Agregar-eventos-a-la-base-de-datos-(PHP) )
 
 [3. Eliminar eventos de la base de datos](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/10.3.-Eliminar-eventos-de-la-base-de-datos-(PHP) )
+
+[4. Actualizar eventos en la base de datos](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/10.4.-Actualizar-eventos-en-la-base-de-datos-(PHP) )
