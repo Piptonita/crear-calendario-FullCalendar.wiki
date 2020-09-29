@@ -25,3 +25,5 @@ Para ver mas tutoriales como este visita la sección PiptoDo en https://piptonit
 ## Crear persistencia con Backend PHP
 
 [1. Crear la base de datos y mostrar eventos](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/10.1.-Crear-la-base-de-datos-y-mostrar-eventos-(PHP) )
+
+[2. Agregar eventos a la base de datos](https://github.com/Piptonita/crear-calendario-FullCalendar/wiki/10.2.-Agregar-eventos-a-la-base-de-datos-(PHP) )
